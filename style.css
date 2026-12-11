@@ -659,6 +659,10 @@ table.footer-table th {
 		font-size: 18px
 	}
 
+	.quote {
+		left: 0px;
+	}
+
 	.hero-sm-wrap {
 		display: block;
 		margin-top: -60px;
