@@ -1,7 +1,7 @@
 const swiper = new Swiper('.swiper-main', {
   slidesPerView: 'auto',
   centeredSlides: true,
-  initialSlide: 2,
+  initialSlide: window.innerWidth <= 478 ? 0 : 2,
   spaceBetween: 30,
 
   pagination: {
@@ -30,7 +30,7 @@ const gallerySwiper = new Swiper('.swiper-gallery', {
 
     slidesPerView: 'auto',
     centeredSlides: true,
-    initialSlide: 1,
+    initialSlide: window.innerWidth <= 478 ? 0 : 1,
     spaceBetween: 20,
 
     pagination: {

@@ -20,8 +20,6 @@
 <body>
 
 	<div class="page-wapper"> <!-- OPEN PAGE WRAPPER -->
-
-	<header>
 		
 		<!------------------------------- NAVIGATION ------------------------------->
 
@@ -31,13 +29,13 @@
 
 				<div class="row row-align-center" > <!-- ROW -->
 				
-					<div class="col col-lg-3"> <!-- LOGO -->
+					<div class="col col-lg-3 col-sm-10"> <!-- LOGO -->
 						
 						<a href="index.html"><img src="images/logo.svg" class="logo"></a>
 
 					</div>
 
-					<div class="col col-lg-7"> <!-- MENU -->
+					<div class="col col-lg-7 u-sm-none"> <!-- MENU -->
 
 						<ul class="nav-menu">
 							<li> <a href="services.html"> Studio Services</a> </li>
@@ -56,13 +54,24 @@
 
 					</div>  <!-- COLUMN ENDS -->
 
+					<div class="col"> <!-- COLUMN -->
+
+						<div class="hamburger">  <!-- HAMBURGER MENU -->
+								
+								<svg width="100%" height="auto" viewBox="0 0 32 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+									<rect width="32" height="2" fill="#C18502"/>
+									<rect width="32" height="2" transform="translate(0 8)" fill="#C18502"/>
+									<rect width="32" height="2" transform="translate(0 16)" fill="#C18502"/></svg>
+
+						</div>
+							
+					</div>	 <!-- COLUMN ENDS -->
+
 				</div> <!-- ROW ENDS -->
 
 			</div> <!-- CONTAINER ENDS -->
 
 		</nav>
-
-	</header>
 
 	<!------------------------------- HERO ------------------------------->
 
@@ -72,29 +81,33 @@
 
 			<div class="row row-align-center"> <!-- ROW -->
 
-				<div class="col col-lg-5 img-sm img-sm-crop"> <!-- COLUMN 1-->
+				<div class="col col-lg-5 u-sm-none"> <!-- COLUMN 1-->
 						
 					<img src="images/home-hero.png" class="hero-img" style="width:112%;" alt=" close up of hands working with clay carefully with a spatula, framed through a vase silhouette">
 						
 				</div> <!-- COLUMN ENDS -->
 
-				<div class="col col-lg-6 img-sm img-sm-crop"> <!-- COLUMN 2-->
+				<div class="hero-sm-wrap">
+					<img src="images/home-hero-sm.jpg" style="width:120%" alt=" close up of hands working with clay carefully with a spatula">
+				</div>
+
+				<div class="col col-lg-6 col-sm-12"> <!-- COLUMN 2-->
 
 					<div class="hero-txt">
 
-						<h1>Made by Hand. Made by You.</h1>
+						<h1 class="hero-txt">Made by Hand. Made by You.</h1>
 
 						<!-- CTA BUTTON -->
 						<a class="button button-red" href="services.html">Explore our Studio</a>
 
-						<div style="margin: 200px auto 180px 64px;">
-							
+						<div class="home-quote">
+
 							<div class="quote">
 								<img src="images/icon-quote.svg" style="width: 5%">
 							</div>
 
 							<h2 class="h2-quote">We’re so much more than your favourite Pottery Studio...</h2>
-							<p style="font-size: 22px;">Viva Clayworks</p>
+							<p class="quote-name">Viva Clayworks</p>
 						</div>
 
 					</div>
@@ -113,9 +126,9 @@
 		
 		<div class="container"> <!-- CONTAINER -->
 				
-			<div class="row row-align-center u-margin"> <!-- ROW 1 -->
+			<div class="row row-align-center u-margin sm-order"> <!-- ROW 1 -->
 					
-				<div class="col col-lg-6 col-sm-12"> <!-- COLUMN 1 -->
+				<div class="col col-lg-6 col-sm-12 order-bottom"> <!-- COLUMN 1 -->
 
 					<h2> Pottery Classes </h2>
 					<p>Whether you're picking up clay for the first time or looking to grow your skills, our pottery classes are a place to explore, experiment, and create. Learn at your own pace, get inspired by fellow creatives, and turn your ideas into something uniquely yours.</p>
@@ -125,7 +138,7 @@
 
 				</div> <!-- COLUMN ENDS -->
 
-				<div class="col col-lg-6 col-sm-12"> <!-- COLUMN 2 -->
+				<div class="col col-lg-6 col-sm-12 order-top"> <!-- COLUMN 2 -->
 
 					<img src="images/home-classes.webp" class="home-img-left" alt="close up to a person working with clay and tools">
 
@@ -153,9 +166,9 @@
 
 			</div> <!-- ROW ENDS -->
 
-			<div class="row row-align-center u-margin"> <!-- ROW 3 -->
+			<div class="row row-align-center u-margin sm-order"> <!-- ROW 3 -->
 					
-				<div class="col col-lg-6 col-sm-12"> <!-- COLUMN 1 -->
+				<div class="col col-lg-6 col-sm-12 order-bottom"> <!-- COLUMN 1 -->
 
 					<h2> Community Firing </h2>
 					<p>Bring your creations to life with our community firing sessions! Share the kiln with fellow potters, learn from one another, and watch your hard work transform into finished pieces. Whether you're a beginner or a seasoned maker, there's always room to create together.</p>
@@ -165,7 +178,7 @@
 
 				</div> <!-- COLUMN ENDS -->
 
-				<div class="col col-lg-6 col-sm-12"> <!-- COLUMN 2 -->
+				<div class="col col-lg-6 col-sm-12 order-top"> <!-- COLUMN 2 -->
 
 					<img src="images/home-firing.webp" class="home-img-left" alt="a person openning a kiln with a pottery shelf in the background">
 
@@ -189,7 +202,7 @@
 					
 				<div class="col col-lg-5 col-sm-12"> <!-- COLUMN 2-->
 
-					<h2 style="text-align: right;">Market Page</h2>
+					<h2 class="market-text">Market Page</h2>
 
 				</div> <!-- COLUMN ENDS -->
 
@@ -197,7 +210,7 @@
 
 		</div> <!-- CONTAINER ENDS -->
 
-		<img src="images/market.svg" class="market">
+		<img src="images/market.svg" class="market u-sm-none">
 
 		<!-- SWIPER CAROUSEL-->
 
@@ -233,7 +246,7 @@
 
 			<div class="container"><!-- CONTAINER -->
 				
-				<div class="row"> <!-- ROW -->
+				<div class="row sm-row-gap"> <!-- ROW -->
 					
 					<div class="col col-lg-3 col-sm-12"><!-- COLUMN 1 -->
 						
@@ -258,7 +271,7 @@
 
 					</div> <!-- column ends -->
 
-					<div class="col col-lg-4"> <!-- COLUMN 2 -->
+					<div class="col col-lg-4 col-sm-12"> <!-- COLUMN 2 -->
 						
 						<h2 class="h2 text-white">Join our Newletter!</h2>
 
@@ -318,7 +331,7 @@
 
 					</div><!-- column 3 ends -->
 
-					<div class="col col-lg-2"> <!-- COLUMN 4 -->
+					<div class="col col-lg-2 col-sm-12"> <!-- COLUMN 4 -->
 						
 						<h3 class="h3 text-white">Explore</h3>
 

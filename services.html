@@ -20,8 +20,6 @@
 <body>
 
 	<div class="page-wapper"> <!-- OPEN PAGE WRAPPER -->
-
-	<header>
 		
 		<!------------------------------- NAVIGATION ------------------------------->
 
@@ -31,13 +29,13 @@
 
 				<div class="row row-align-center" > <!-- ROW -->
 				
-					<div class="col col-lg-3"> <!-- LOGO -->
+					<div class="col col-lg-3 col-sm-10"> <!-- LOGO -->
 						
 						<a href="index.html"><img src="images/logo.svg" class="logo"></a>
 
 					</div>
 
-					<div class="col col-lg-7"> <!-- MENU -->
+					<div class="col col-lg-7 u-sm-none"> <!-- MENU -->
 
 						<ul class="nav-menu">
 							<li> <a href="services.html"> Studio Services</a> </li>
@@ -56,13 +54,24 @@
 
 					</div>  <!-- COLUMN ENDS -->
 
+					<div class="col"> <!-- COLUMN -->
+
+						<div class="hamburger">  <!-- HAMBURGER MENU -->
+								
+								<svg width="100%" height="auto" viewBox="0 0 32 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+									<rect width="32" height="2" fill="#C18502"/>
+									<rect width="32" height="2" transform="translate(0 8)" fill="#C18502"/>
+									<rect width="32" height="2" transform="translate(0 16)" fill="#C18502"/></svg>
+
+						</div>
+							
+					</div>	 <!-- COLUMN ENDS -->
+
 				</div> <!-- ROW ENDS -->
 
 			</div> <!-- CONTAINER ENDS -->
 
 		</nav>
-
-	</header>
 
 	<!------------------------------- HERO ------------------------------->
 
@@ -87,7 +96,7 @@
 
 		<!------------------------------- SERVICES ------------------------------->
 
-	<section style="margin-top: -200px;">
+	<section class="service-wrap">
 		
 		<div class="container"> <!-- CONTAINER -->
 				
@@ -96,7 +105,7 @@
 				<div class="col col-lg-6 col-sm-12"> <!-- COLUMN -->
 
 					<div> <!-- SERVICES LINKS -->
-						<img src="images/services.svg" style="width: 1228px">
+						<img src="images/services.svg" class="u-sm-none" style="width: 1228px">
 
 						<div class="services-links">
 
@@ -336,7 +345,7 @@
 
 		</div> <!-- CONTAINER ENDS -->
 
-		<img src="images/events.svg" class="market">
+		<img src="images/events.svg" class="market u-sm-none">
 
 		<!-- SWIPER CAROUSEL-->
 
@@ -437,7 +446,7 @@
 
 			<div class="container"><!-- CONTAINER -->
 				
-				<div class="row"> <!-- ROW -->
+				<div class="row sm-row-gap"> <!-- ROW -->
 					
 					<div class="col col-lg-3 col-sm-12"><!-- COLUMN 1 -->
 						
@@ -460,9 +469,9 @@
 
 						</div> <!-- footer left ends -->
 
-					</div> <!-- column 1 ends -->
+					</div> <!-- column ends -->
 
-					<div class="col col-lg-4"> <!-- COLUMN 2 -->
+					<div class="col col-lg-4 col-sm-12"> <!-- COLUMN 2 -->
 						
 						<h2 class="h2 text-white">Join our Newletter!</h2>
 
@@ -522,7 +531,7 @@
 
 					</div><!-- column 3 ends -->
 
-					<div class="col col-lg-2"> <!-- COLUMN 4 -->
+					<div class="col col-lg-2 col-sm-12"> <!-- COLUMN 4 -->
 						
 						<h3 class="h3 text-white">Explore</h3>
 
@@ -539,7 +548,7 @@
 							</ul>
 						</div>
 
-					</div> <!-- COLUMN 4 ENDS -->
+					</div> <!-- COLUMN ENDS -->
 				
 				</div> <!-- ROW ENDS -->
 
