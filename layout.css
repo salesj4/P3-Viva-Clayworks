@@ -22,8 +22,8 @@
 	align-content: stretch;
 }
 
-.row-justify-end {
-	justify-content: flex-end;
+.row-justify-start {
+	justify-content: flex-start;
 }
 
 .row-justify-center {

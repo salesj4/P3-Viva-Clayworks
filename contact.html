@@ -4,17 +4,385 @@
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<title>Contact Us | Viva Clayworks</title>
+
+	<!-- STYLES -->
+	<link rel="stylesheet" type="text/css" href="normalize.css">
+	<link rel="stylesheet" type="text/css" href="layout.css">
+	<link rel="stylesheet" type="text/css" href="style.css">
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"/>
+
+	<!-- FONTS -->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Berkshire+Swash&family=Roboto+Serif:ital,opsz,wght@0,8..144,100..900;1,8..144,100..900&display=swap" rel="stylesheet">
+
 </head>
 <body>
+
+	<div class="page-wapper"> <!-- OPEN PAGE WRAPPER -->
+
 	<header>
 		
-		<div>
-			
-			<h1>Contact Us</h1>
-			<p>asdfghjkl</p>
+		<!------------------------------- NAVIGATION ------------------------------->
 
-		</div>
+		<nav class="nav"> 
+
+			<div class="container" style="width: 94%"> <!-- CONTAINER -->
+
+				<div class="row row-align-center" > <!-- ROW -->
+				
+					<div class="col col-lg-3"> <!-- LOGO -->
+						
+						<a href="index.html"><img src="images/logo.svg" class="logo"></a>
+
+					</div>
+
+					<div class="col col-lg-7"> <!-- MENU -->
+
+						<ul class="nav-menu">
+							<li> <a href="services.html"> Studio Services</a> </li>
+							<li> <a href=""> FAQs </a> </li>
+							<li> <a href=""> Shop </a> </li>
+							<li> <a href="about.html"> About Us </a> </li>
+							<li> <a href="contact.html"> Contact Us</a> </li>
+						</ul>
+
+					</div>
+
+					<div class="col col-lg-2 u-sm-none"> <!-- COLUMN -->
+
+						<!-- CTA BUTTON -->
+						<a class="button button-gold button-small nav-cta" href="contact.html#contact">Inquire Now</a>
+
+					</div>  <!-- COLUMN ENDS -->
+
+				</div> <!-- ROW ENDS -->
+
+			</div> <!-- CONTAINER ENDS -->
+
+		</nav>
 
 	</header>
+
+	<!------------------------------- HERO ------------------------------->
+
+	<section>
+		
+		<div class="container"> <!-- CONTAINER -->
+				
+			<div class="row row-align-start"> <!-- ROW -->
+
+				<div class="col col-lg-5 img-sm img-sm-crop"> <!-- COLUMN 1-->
+						
+					<img src="images/contact-hero.png" class="hero-img" style="width:80%;" alt="two people in a pottery wheel assisting each other to shape clay, framed through a stack of mugs silhouette">
+						
+				</div> <!-- COLUMN 1 ENDS -->
+					
+				<div class="col col-lg-6 col-sm-12"> <!-- COLUMN 2-->
+
+					<h1>Contact Us</h1>
+					<p>Ready to join our creatively engaged community? </br>						Need a bit more information first? </br>
+						We’re looking forward to working with you.</p>
+
+					<div class="links-items"> <!-- LINKS -->
+
+						<img src="images/email.svg">
+						<a class="button button-secondary" href="">info@vivaclayworks.com</a>
+
+					</div>
+
+					<div class="links-items">
+
+						<img src="images/email.svg">
+						<a class="button button-secondary" href="">kj@vivaclayworks.com</a>
+
+					</div>
+
+					<div class="links-items">
+
+						<img src="images/phone.svg">
+						<a class="button button-secondary" href="">(780) 413-0118</a>
+
+					</div>
+
+					<div class="links-items">
+
+						<img src="images/map.svg">
+						<a class="button button-secondary" href="">10125 81 Ave NW, Edmonton, AB T6E 1W9</a>
+
+					</div>
+
+					<div class="map"> <!-- MAP -->
+
+						<img src="images/map.webp" style="width: 100%" alt="maps view of the studio location">
+
+					</div>
+
+				</div> <!-- COLUMN 2 ENDS -->
+
+			</div> <!-- ROW ENDS -->
+
+		</div> <!-- CONTAINER ENDS -->
+
+	</section>
+
+	<!------------------------------- MESSAGE ------------------------------->
+
+	<section id="contact">
+		
+		<div class="container"> <!-- CONTAINER -->
+				
+			<div class="row row-align-center"> <!-- ROW -->
+					
+				<div class="col col-lg-7 col-sm-12"> <!-- COLUMN 1-->
+
+					<h2> Send us a Message! </h2>
+					<p>Have a question or need a little more information? We'd love to hear from you! Whether you're curious about our classes, workshops, or studio services, send us a message and we'll be happy to help.
+					</p>
+
+				</div> <!-- COLUMN 1 ENDS -->
+
+				<!------------------ FORM ------------------>
+					<div class="col col-lg-9 col-sm-12">  <!-- COLUMN 2 -->
+
+						<form class="contact-form">
+							<div>
+								<input type="name" id="name" class="input" placeholder="Your Name">
+							</div>
+
+							<div>
+								<input type="inquiry" id="inquiry" class="input" placeholder="Subject of Inquiry">
+							</div>
+
+							<div>
+								<input type="location" id="location" class="input" placeholder="Studio Location">
+							</div>
+
+							<div>
+								<input type="tel" id="phone" class="input" placeholder="Phone Number">
+							</div>
+
+							<div>
+								<input type="Email" id="email" class="input" placeholder="Email Address">
+							</div>
+
+							<!-------------- TEXT AREA -------------->
+							<div class="text-area-wrap"> 
+
+								<textarea id="message" class="input text-area-contact" placeholder="Leave a Message"></textarea>
+
+							</div>
+
+							<div>
+								<button type="submit" class="button button-gold"> Send Message </button>
+							</div>
+
+						</form>
+
+					</div> <!-- COLUMN 2 ENDS -->
+				
+			</div> <!-- ROW ENDS -->
+
+		</div><!-- CONTAINER ENDS -->
+
+	</section>
+
+		<!------------------------------- NEWSLETTER ------------------------------->
+
+	<section>
+		
+		<div class="container"> <!-- CONTAINER -->
+				
+			<div class="row row-align-center"> <!-- ROW -->
+					
+				<div class="col col-lg-6 col-sm-12"> <!-- COLUMN -->
+
+					<h2> Join our Newsletter! </h2>
+					<p>Stay in the loop with all things pottery! </br>
+						Sign up for our newsletter to hear about upcoming classes, workshops, studio events, and market shop drops. </br></br>
+						There's always something new taking shape!
+					</p>
+
+					<div class="input-email">  <!-- EMAIL -->
+							
+						<div>
+							<input type="Email" id="email" class="input input-footer " placeholder="example@email.com">
+						</div>
+
+						<!-- CTA BUTTON -->
+						<a class="button button-red button-small" href="">Subscribe</a>
+
+					</div>
+
+				</div> <!-- COLUMN ENDS -->
+
+			</div> <!-- ROW ENDS -->
+
+		</div> <!-- CONTAINER ENDS-->
+
+	</section>
+
+			<!------------------------------- CANCEL ------------------------------->
+
+	<section>
+		
+		<div class="container"> <!-- CONTAINER -->
+				
+			<div class="row row-align-center"> <!-- ROW 1 -->
+					
+				<div class="col col-lg-12 col-sm-12"> <!-- COLUMN -->
+					
+					<h2> Cancellations & Refunds </h2>
+
+					<div class="frame">
+
+						<p><span class="font-bold text-red"> Rebook: </span> If you have already paid for a future course we will assist you to rebook into the future. </p>
+
+						<p><span class="font-bold text-red">Convert to Gift Voucher:</span>  We can also convert your purchase into a gift voucher which would be valid for two years. This would allow you to apply it to a future course, clay, tools, a pottery night experience or purchasing pieces from our shop.</p>
+
+						<p><span class="font-bold text-red">Refund:</span>  If you wish to request a refund for (a 6-week course, clay and tools), (a 6-week course and clay) or (a 6-week course) a $50 admin fee will be held back. </p>
+
+						<p><span class="font-bold text-red">Cancellation: </span> if you are cancelling a Pottery Night Event, please do so 7 days in advance for full refund. Within 7 days we will try to rebook you.</p>
+
+						<p><span class="font-bold text-red">Late Policy:</span>  Pottery Night Events start on the hour, if you are 15+ minutes late, we will rebook you for another evening.</p>
+
+						<p>If you have paid for a course in advance and wish to exercise one of these options please email us at <span class="font-bold text-red">kj@vivaclayworks.com. </span> This will assist us in keeping your requests organized.</p>
+
+					</div>
+
+				</div> <!-- COLUMN ENDS -->
+
+			</div> <!-- ROW ENDS -->
+
+		</div> <!-- CONTAINER ENDS -->
+
+	</section>
+
+
+		<!------------------------------- FOOTER ------------------------------->
+
+		<footer>
+
+			<div class="container"><!-- CONTAINER -->
+				
+				<div class="row"> <!-- ROW -->
+					
+					<div class="col col-lg-3 col-sm-12"><!-- COLUMN 1 -->
+						
+						<div class="footer-left u-sm-none"> <!-- FOOTER LEFT WRAP -->
+							
+							<div class="footer-logo"> 
+								
+								<a href="index.html"><img src="images/logo.svg"></a>
+							
+							</div>
+
+							<div>
+								
+								<h2 class="h2 text-white"> Visit our Socials! </h2>
+
+								<a href=""><img src="images/icon-facebook.svg"></a>
+								<a href=""><img src="images/icon-instagram.svg"></a>
+
+							</div>
+
+						</div> <!-- footer left ends -->
+
+					</div> <!-- column 1 ends -->
+
+					<div class="col col-lg-4"> <!-- COLUMN 2 -->
+						
+						<h2 class="h2 text-white">Join our Newletter!</h2>
+
+						<div class="input-email">
+							
+							<div>
+								<input type="Email" id="email" class="input input-footer " placeholder="example@email.com">
+							</div>
+
+							<!-- CTA BUTTON -->
+							<a class="button button-red button-small" href="">Subscribe</a>
+
+						</div>
+
+						<div style="margin-top: 112px;"> 
+
+							<p class="p-bold"> Location </p>
+							10125 81 Ave NW, Edmonton, AB T6E 1W9
+
+						</div>
+
+					</div> <!-- COLUMN 2 ENDS -->
+
+					<div class="col col-lg-3 col-sm-12"><!-- COLUMN 3 -->
+						
+						<h3 class="h3 text-white"> Hours </h3>
+
+						<div>
+							
+							<table class="footer-table">
+								<tr>
+									<th>Mon</th>
+									<td>6:00 - 9:00 PM</td>
+								</tr>
+								<tr>
+									<th>Tue</th>
+									<td>1:00 - 4:00 PM <br> 6:00 - 9:00 PM</td>
+								</tr>
+								<tr>
+									<th>Wed</th>
+									<td>9:00 - 12:00 PM <br> 6:00 - 9:00 PM</td>
+								</tr>
+								<tr>
+									<th>Thu</th>
+									<td>1:00 - 4:00 PM <br> 6:00 - 9:00 PM</td>
+								</tr>
+								<tr>
+									<th>Fri</th>
+									<td>1:00 - 4:00 PM <br> 6:00 - 9:00 PM</td>
+								</tr>
+								<tr>
+									<th>Sat</th>
+									<td>6:00 - 9:00 PM <br> 12:30 - 3:30 PM</td>
+								</tr>
+							</table>
+				  		</div>
+
+					</div><!-- column 3 ends -->
+
+					<div class="col col-lg-2"> <!-- COLUMN 4 -->
+						
+						<h3 class="h3 text-white">Explore</h3>
+
+						<div> 
+							<ul class="sitemap">
+								<li><a href="services.html#pottery-classes">Classes</a></li>
+								<li><a href="services.html#workshop-events">Workshops</a></li>
+								<li><a href="services.html#firing">Community Firing</a></li>
+								<li>Shop</li>
+								<li>Products</li>
+								<li>FAQs</li>
+								<li><a href="about.html">About Us</a></li>
+								<li><a href="contact.html">Contact Us</a></li>
+							</ul>
+						</div>
+
+					</div> <!-- COLUMN 4 ENDS -->
+				
+				</div> <!-- ROW ENDS -->
+
+				<div class="copyright"> <!-- COPYRIGHT -->
+								
+					© 2026 Viva Clayworks Edmonton
+					<a href="#"> Privacy Policy </a>
+					<a href="#"> Terms </a>
+							
+				</div>
+		
+			</div><!-- container ends -->
+
+		</footer>
+
+	</div><!-- CLOSE PAGE WRAPPER -->
 </body>
 </html>
